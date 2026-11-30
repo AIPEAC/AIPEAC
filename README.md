@@ -20,10 +20,10 @@ I’m Allen. I am interested in building applications using Flutter as well as u
       <br/>
       <!-- top-langs:start -->
 <table align="left">
-<tr><td height="40">Rust 40.3%</td><td height="40">C++ 4.1%</td></tr>
-<tr><td height="40">Dart 28.9%</td><td height="40">Gleam 3.8%</td></tr>
-<tr><td height="40">Java 9.8%</td><td height="40">Shell 2.8%</td></tr>
-<tr><td height="40">Python 6.5%</td><td height="40">Others 3.8%</td></tr>
+<tr><td height="40">Rust 39.6%</td><td height="40">C++ 4.0%</td></tr>
+<tr><td height="40">Dart 28.4%</td><td height="40">Gleam 3.7%</td></tr>
+<tr><td height="40">Java 9.7%</td><td height="40">Shell 3.1%</td></tr>
+<tr><td height="40">Python 7.4%</td><td height="40">Others 4.2%</td></tr>
 </table>
 <!-- top-langs:end -->
     </td>
